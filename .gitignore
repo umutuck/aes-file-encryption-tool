@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Files produced while testing the tool - never commit encrypted or decrypted test output
+*.enc
+*.decrypted
+.tmp_aesf_*
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

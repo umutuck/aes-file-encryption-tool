@@ -1,0 +1,4 @@
+This is a sample test file created by the group for the AES File Encryption Tool demo.
+It contains no real personal data.
+
+Line 3: Mixed characters -> 12345 !@#$% çşğüöı
